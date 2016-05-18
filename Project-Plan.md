@@ -10,17 +10,17 @@ Sprint 1 ==> End Date 12 June 2016
   1. Architecture Design 
   2. Screens Design, Business Logic, Database objects, DFD diagram etc
   3. Below are the screen which we will cover in this sprint
-    1.  [Login](login)
-    1.  [Dashboard](dashboard)
-    1.  [Candidate Info](ci)
-          * [List Page](lp)
-          * [Add/Update Candidate Info](aci)
-          * [Delete Candidate Info](dci)
-    1.  [Panel](pnl)
-          * [List Page](lp)
-          * [Add/Update Panel](aci)
-          * [Delete Panel](dci)
-    1.  [xyz](dashboard)
-    1.  [abc](ci)
+    1.  [Login](https://github.com/rmsateam/rms/wiki/Login-Page)
+    1.  [Dashboard](https://github.com/rmsateam/rms/wiki/Dashboard)
+    1.  [Candidate Info](https://github.com/rmsateam/rms/wiki/Candidate-Info-List)
+          * [List Page](https://github.com/rmsateam/rms/wiki/Candidate-Info-List)
+          * [Add/Update Candidate Info](https://github.com/rmsateam/rms/wiki/Add-Update-Candidate-Info)
+          * [Delete Candidate Info](https://github.com/rmsateam/rms/wiki/Delete-Candidate-Info)
+    1.  [Panel](https://github.com/rmsateam/rms/wiki/Panel-List)
+          * [List Page](https://github.com/rmsateam/rms/wiki/Panel-List)
+          * [Add/Update Panel](https://github.com/rmsateam/rms/wiki/Add-Update-Panel)
+          * [Delete Panel](https://github.com/rmsateam/rms/wiki/Delete-Panel)
+    1.  [xyz](https://github.com/rmsateam/rms/wiki)
+    1.  [abc](https://github.com/rmsateam/rms/wiki)
 
 ***
