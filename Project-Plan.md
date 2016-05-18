@@ -7,7 +7,7 @@ Phase One
 Phase Two
 
 Sprint 1 ==> End Date 12 June 2016
-  1. Architecture Design 
+  1. [Architecture Design](https://github.com/rmsateam/rms/wiki/RMS-Architecture) 
   2. Screens Design, Business Logic, Database objects, DFD diagram etc
   3. Below are the screen which we will cover in this sprint
     1.  [Login](https://github.com/rmsateam/rms/wiki/Login-Page)
