@@ -1,0 +1,50 @@
+* `Team Building <https://docs.google.com/document/d/1EQM_K5g9rAuoK0CHAGRHSEuek9b-26NyNB1lm3Gm_5I/edit>`_
+* `Rough Analysis of technical component for RMS <https://docs.google.com/document/d/1Mc99z3sTmnCygcKk15nOjddUsQGlt0VIk1CFIusNVZQ/edit>`_
+* `Important document in project building <https://docs.google.com/document/d/1V9qX3vgpk7Swb-Fhw8BdsEcIysPYD3W96nrCloi1pI0/edit>`_
+* `RMS Case Study Link <https://docs.google.com/document/d/11-zcBUoDH7ihbPFyv16KS7vD6-UPI50uHpxwkxNMj0Y/edit>`_
+* `Technical Component/Functionality <https://docs.google.com/document/d/1O3CT62rwao5kTvZyl78Dg08NqmMfTmA_BIJkNNhSJGM/edit>`_
+
+**Project Documentation:**
+
+Phase 1
+
+* `Check List <https://docs.google.com/spreadsheets/d/1A4tRwfY7P68ToC2VmDy_Txnw9riFuhovRTngvwS7JXA/edit#gid=834476003>`_
+* `Project Charter Template <https://docs.google.com/document/d/1eREklkVo0d_N_ZZkhtfSIVKG2JJWrf2qx2rZ5ZMyX5I/edit#heading=h.yq36lt20728s>`_
+* `Communication Plan <https://docs.google.com/document/d/1B9g8hUnLqaiOKc8adQdnvbGlAeYHdzjn__Ov3AiVDgU/edit#>`_
+* `Software Development Project Plan Template <https://drive.google.com/file/d/0B0qMFGXFXhzvcThkSkdLa0ltREE/view?ths=true>`_
+Phase 2
+
+* `Business Process Workflow <https://docs.google.com/document/d/1M02iCPmsnmmHGcIUSR7fcPT0Zzy_iywQ2gY_hfJTvow/edit#>`_
+* `Use Case Template <https://docs.google.com/document/d/1VoNRl9H0MCwu8u0W8GLdsF22jCPf30EgmlO74kQnsuU/edit>`_
+* `Requirements and Traceability Template <https://docs.google.com/spreadsheets/d/1s9qZYCebciAlu5tGfCJOORpSWdRSAj0R9dxmBlHaw-k/edit#gid=457154955>`_
+* `Comprehensive Test Plan <https://docs.google.com/document/d/1AKJ3Ci60bYjG1OUKM2oVA76_nu3IrkFhohjk75dSh-U/edit#>`_
+* `Status Report Template <https://docs.google.com/document/d/1QGeEHHwvvu2J_hzxqAUOrEVEdIh9PVIHWHGJP89ZMW4/edit#>`_
+* `Risk Registerand Issue Tracker Template <https://docs.google.com/spreadsheets/d/1BtbBBX0wfrerGAM7L_CZWKgkc34sFsQ_aoE8vsIrsVA/edit#gid=1222973332>`_
+* `Use Case Components <https://drive.google.com/file/d/0B0qMFGXFXhzvdUNjOEE4T0duWEE/view?ths=true>`_
+* `Activity Diagram Components <https://drive.google.com/file/d/0B0qMFGXFXhzvMDAtTnQyRHNjT0k/view?ths=true>`_
+FSD:
+
+* `HR <https://docs.google.com/document/d/1gIZcT6hvOb-45qTJP-I3-oarbfze24Um_W6-VcjIKyM/edit>`_
+* `Exam <https://docs.google.com/document/d/1z4JrLVHjvvFtQ8JtPfqE20nhDSmulvGTbMHc5Nrpl3U/edit>`_
+* `Workflow <https://docs.google.com/document/d/11QPljyCQcCylO_QbXS1ZWH5O3gb9D9v-g0D9SG-iZLE/edit>`_
+* `Scheduling <https://docs.google.com/document/d/152SRgrL8pbrFqQlKo-V81MC_S1guSgcHUXw3MsjN5uY/edit>`_
+* `Authentication <https://docs.google.com/document/d/1HdFHoYCqzHuKbjz_Ozaq6V54X4MnFZ363Hug7UI4JwI/edit>`_
+* `Autherization <https://docs.google.com/document/d/1nNXZtU0Ge-BWKgXg7UuAambu-TZ4SqmKoduNnMQAwAw/edit>`_
+* `Reports <https://docs.google.com/document/d/1ChKMtQJFide9tJ8LXdPaEETuIDfGitrFNuLAR2_VRuU/edit>`_
+
+Phase 3
+
+Phase 4
+
+Phase 5
+
+
+
+
+
+
+
+
+
+
+`<<Home <https://bitbucket.org/ateam05/rms/wiki/Home>`_
